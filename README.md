@@ -1,76 +1,49 @@
-# 👋 Hello, I'm Mohamed Reda Amer!
+# Hi there, I'm Mohamed Reda Amer
 
-## 🚀 About Me
-🎓 **Artificial Intelligence Graduate**  
-💻 **Big Data Enthusiast | Data Engineer | Developer**  
-📍 Based in **Egypt**  
+**Forward Deployed Engineer (FDE)** · AI, Native Mobile, Desktop Systems & Big Data  
+Based in **Buraydah, Al-Qassim, Saudi Arabia** · Portfolio: **[mohamedredaaa.github.io](https://mohamedredaaa.github.io/)**
 
-I’m a data-obsessed engineer with a knack for turning chaos into clarity. I build scalable data systems, tinker with AI magic, and thrive on solving puzzles with code. Whether it’s crafting sleek pipelines or diving into the depths of machine learning, I’m all about creating solutions that spark innovation and make data work smarter, not harder. Let’s build the future, one byte at a time. 🚀
-
----
-## 🔧 **Skills & Tools**
-
-### **Programming Languages**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white) ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white) ![Shell Scripting](https://img.shields.io/badge/Shell_Scripting-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
-
-### **Big Data Technologies**  
-![Hadoop](https://img.shields.io/badge/Hadoop-66CCFF?style=for-the-badge&logo=apache-hadoop&logoColor=black) ![Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white) ![Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white) ![Flume](https://img.shields.io/badge/Apache%20Flume-0099CC?style=for-the-badge) ![Sqoop](https://img.shields.io/badge/Apache%20Sqoop-008000?style=for-the-badge) ![NiFi](https://img.shields.io/badge/Apache%20NiFi-007396?style=for-the-badge) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white) ![Hive](https://img.shields.io/badge/Apache%20Hive-FCC624?style=for-the-badge&logo=apachehive&logoColor=black) ![HBase](https://img.shields.io/badge/HBase-DC382D?style=for-the-badge) ![Cassandra](https://img.shields.io/badge/Apache%20Cassandra-1287B1?style=for-the-badge&logo=apachecassandra&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-
-### **Machine Learning & AI**  
-![MLlib](https://img.shields.io/badge/Spark%20MLlib-E25A1C?style=for-the-badge) ![Deep Learning](https://img.shields.io/badge/Deep%20Learning-FF6F00?style=for-the-badge) ![NLP](https://img.shields.io/badge/NLP-0052CC?style=for-the-badge)
-
-### **Data Science Tools**  
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)![Matplotlib](https://img.shields.io/badge/Matplotlib-003B57?style=for-the-badge&logo=matplotlib&logoColor=white) 
-
-### **Other Tools**  
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C87?style=for-the-badge&logo=kali&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Jupyter Notebook](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
----
-
-## 📈 Featured Projects
-
-### 🔗 [Real-Time Stock Market Analysis](https://github.com/Mohamedredaaa/StockMarketAnalysis)
-A real-time data pipeline integrating Kafka, Flume, Spark, and Cassandra for stock price analysis and sentiment tracking.  
-**Technologies**: Kafka | Spark Streaming | Cassandra | MongoDB | Kibana  
-
----
-### 🔗 [Real-Time-E-commerce-Data-Pipeline-with-Spark-ETL](https://github.com/Mohamedredaaa/Real-Time-E-commerce-Data-Pipeline-with-Spark-ETL)
-This ETL project leverages Apache Spark for data processing, transformation, and storage to analyze sales, inventory, and customer feedback data for an e-commerce store called ShopEase. 
-**Technologies**: Kafka | Spark  | sql | matblotlib | sparkML  
+[![Portfolio](https://img.shields.io/badge/Portfolio-mohamedredaaa.github.io-000000?style=flat-square&logo=googlechrome&logoColor=DE5E91)](https://mohamedredaaa.github.io/)
+[![Arabic Portfolio](https://img.shields.io/badge/%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-/ar/-000000?style=flat-square)](https://mohamedredaaa.github.io/ar/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-mohamedredaamer-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamedredaamer/)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-+20_1027_967_412-25D366?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/201027967412)
+[![Email](https://img.shields.io/badge/Email-moamer.work@gmail.com-111111?style=flat-square&logo=gmail&logoColor=white)](mailto:moamer.work@gmail.com)
 
 ---
 
-### 🔗 [Enjaz - Blockchain-Based Car Ownership Transfer System](https://github.com/Mohamedredaaa/Enjaz)
-A blockchain-powered platform enabling secure and transparent vehicle ownership transfers.  
-**Technologies**: Blockchain | Python | Smart Contracts | Flask  
+### What I Build as a Forward Deployed Engineer (FDE)
+
+I work directly from complex business problems to shipped, production-hardened software across every layer — **AI & Real-Time Data Pipelines**, **Dual-Native Mobile (Android & iOS)**, **Rust/Tauri Enterprise Desktop**, **Samsung Tizen Smart TV**, and **Full-Stack Web SaaS**.
+
+### Shipped Flagship Systems
+
+| Product | Domain | Core Stack | Live Showcase |
+|---|---|---|---|
+| **Mo Alarm** | Dual-Native Prayer Times & Zero-Miss Fajr Alarm | Kotlin Compose M3 · SwiftUI · WidgetKit · 210+ Tests | [Live Site & Releases](https://mohamedredaaa.github.io/mo-alarm/) |
+| **MoShare** | Zero-Router 5 GHz Android P2P & Full Phone Clone | Kotlin Compose · Wi-Fi Direct 5GHz · Shizuku | [Live Site & Releases](https://mohamedredaaa.github.io/moshare-releases/) |
+| **MoStream** | Multi-Platform Streaming (TV · Desktop · Mobile) | Samsung Tizen TV · Rust/Tauri v2 · Cloudflare D1 · 1,585+ Tests | [Live Showcase](https://mohamedredaaa.github.io/MoStream-Showcase/) |
+| **Mo-ERP** | Offline-First Multi-Branch ERP, POS & ZATCA QR | Electron · React 19 · MySQL ACID · Rust/Tauri Studio | [Live Interactive Demo](https://mohamedredaaa.github.io/mo-erp-showcase/) |
+| **RAFF / Maktaba** | Offline Bilingual AI Library & 60 FPS Knowledge Graph | Rust · Tauri v2 · React 19 · SQLite FTS5 · Hybrid AI | [Live Site & Installer](https://mohamedredaaa.github.io/raff-maktaba/) |
+| **Mo-Finance** | Saudi-Ready Offline Family Wealth, Land & Rentals | Kotlin Compose · Supabase Postgres RLS · Web Portal | [Live Site & Releases](https://mohamedredaaa.github.io/mo-finance-releases/) |
+| **MoHub Store** | Production E-Commerce SaaS (425+ Commits) | Next.js 14 · TypeScript · Prisma · Docker · Web Push | [mohub-store.vercel.app](https://mohub-store.vercel.app) |
+| **Trrn** | Local Wi-Fi/UDP Android-to-iPhone CallKit Gateway | Flutter · Dart · BLE · CallKit · ESP32 HFP | [Source Repo](https://github.com/Mohamedredaaa/Trrn) |
+| **mo-skills** | Multi-Model AI Agent Swarm Orchestration | Adversarial Debate Review · PR Babysitter · Router | [Source Repo](https://github.com/Mohamedredaaa/mo-skills) |
+| **Stock Market Pipeline** | Real-Time Streaming Analytics (5+ TB/day) | Apache Kafka · Spark Streaming · Cassandra · Kibana | [Source Repo](https://github.com/Mohamedredaaa/StockMarketAnalysis) |
 
 ---
 
-### 🔗 [QR Code Generator](https://github.com/Mohamedredaaa/qr-code-gen)
-A web application to generate QR codes for URLs and text, containerized with Docker for easy deployment.  
-**Technologies**: Python | Flask | Docker  
+### Honors, Credentials & Education
+
+- **Huawei Developer Competition 2024 (Northern Africa):** *Outstanding Performance Award* — Top 8 Finalists out of 70+ teams (**Team Enjaz**, Huawei Cloud CCE/VPC/WAF/RDS)
+- **Samsung Innovation Campus (Big Data, 2024):** *Top #3 Cohort Leaderboard* — Real-time Kafka, Spark & HDFS streaming architectures
+- **M.Sc. Candidate** in Data Engineering & Big Data Analytics · **B.Sc. in Artificial Intelligence**, Mansoura University (*Capstone Grade A+*)
+- **Certifications:** Google Data Analytics (Coursera) · ITI Business Intelligence (150 hrs) · InnovEgypt ITIDA/TIEC · Huawei HCIA-Cloud · ALX Software Engineering · CCIC Business Analysis · Cisco Cybersecurity
 
 ---
 
-### 🔗 [Simple Shell](https://github.com/Mohamedredaaa/simple_shell)
-A custom Unix-like shell implemented in C, supporting interactive and non-interactive modes.  
-**Technologies**: C | System Programming | Unix Shell  
+### Core Engineering Stack
 
----
-
-## 📚 Learning Goals
-- Advanced Machine Learning (Reinforcement Learning, Transformers)
-- Kubernetes for Big Data
-- Ethical Hacking & Cybersecurity
-- Advanced DevOps Practices
-
----
-
-## 🌟 Achievements
-- Graduated from **Faculty of Computer and Information Science** with a **very good** grade in AI.
-- Participated in **Samsung Big Data Camps** and collaborated on high-impact projects.
-- Mastered key technologies in Big Data and AI within **4 years of college**.
-
----
-
-## ⚡ Fun Fact
-I'm a lifelong learner who believes in the power of community and open-source development. Let's collaborate to innovate and create impactful solutions! 🚀
+- **AI & Big Data:** Python, LLM Agent Swarms, Apache Kafka, Apache Spark Streaming, HDFS, Cassandra, MongoDB, Power BI, SSIS/SSAS
+- **Native Mobile:** Kotlin, Jetpack Compose, Material 3, Hilt, Room, SwiftUI, WidgetKit, C++20 POSIX
+- **Desktop & Smart TV:** Rust, Tauri v2, Electron, Samsung Tizen Smart TV (AVPlay / HLS), SQLite FTS5
+- **Web, Databases & Cloud:** TypeScript, Next.js 14, React 19, MySQL ACID, PostgreSQL, Supabase RLS, Cloudflare Workers & D1, Huawei Cloud, AWS S3, Docker
