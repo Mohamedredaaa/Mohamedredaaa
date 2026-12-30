@@ -1,6 +1,6 @@
 # Hi there, I'm Mohamed Reda Amer
 
-**Forward Deployed Engineer (FDE)** · AI, Native Mobile, Desktop Systems & Big Data  
+**Forward Deployed Engineer (FDE)** · Software, AI, Data & Marketing Analytics  
 Based in **Buraydah, Al-Qassim, Saudi Arabia** · Portfolio: **[mohamedredaaa.github.io](https://mohamedredaaa.github.io/)**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-mohamedredaaa.github.io-000000?style=flat-square&logo=googlechrome&logoColor=DE5E91)](https://mohamedredaaa.github.io/)
@@ -43,7 +43,7 @@ I work directly from complex business problems to shipped, production-hardened s
 
 ### Core Engineering Stack
 
-- **AI & Big Data:** Python, LLM Agent Swarms, Apache Kafka, Apache Spark Streaming, HDFS, Cassandra, MongoDB, Power BI, SSIS/SSAS
+- **AI, Data & Marketing Analytics:** Python, SQL, LLM Agent Swarms, Apache Kafka, Apache Spark Streaming, HDFS, Cassandra, Power BI, Tableau, SSIS/SSAS, Funnel & Campaign KPIs
 - **Native Mobile:** Kotlin, Jetpack Compose, Material 3, Hilt, Room, SwiftUI, WidgetKit, C++20 POSIX
 - **Desktop & Smart TV:** Rust, Tauri v2, Electron, Samsung Tizen Smart TV (AVPlay / HLS), SQLite FTS5
 - **Web, Databases & Cloud:** TypeScript, Next.js 14, React 19, MySQL ACID, PostgreSQL, Supabase RLS, Cloudflare Workers & D1, Huawei Cloud, AWS S3, Docker
