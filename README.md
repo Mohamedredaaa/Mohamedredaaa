@@ -6,7 +6,7 @@ Based in **Buraydah, Al-Qassim, Saudi Arabia** · Portfolio: **[mohamedredaaa.gi
 [![Portfolio](https://img.shields.io/badge/Portfolio-mohamedredaaa.github.io-000000?style=flat-square&logo=googlechrome&logoColor=DE5E91)](https://mohamedredaaa.github.io/)
 [![Arabic Portfolio](https://img.shields.io/badge/%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-/ar/-000000?style=flat-square)](https://mohamedredaaa.github.io/ar/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-mohamedredaamer-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamedredaamer/)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-+20_1027_967_412-25D366?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/201027967412)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-+966_54_168_8578-25D366?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/966541688578)
 [![Email](https://img.shields.io/badge/Email-moamer.work@gmail.com-111111?style=flat-square&logo=gmail&logoColor=white)](mailto:moamer.work@gmail.com)
 
 ---
